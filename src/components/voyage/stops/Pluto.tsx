@@ -77,6 +77,17 @@ export function PlutoStop() {
             <span>
               © {new Date().getFullYear()} {t(profile.name)}
             </span>
+            <span>
+              Developed by{" "}
+              <a
+                href="https://www.instagram.com/7uvshu/?hl=en"
+                target="_blank"
+                rel="noreferrer"
+                className="text-fg/85 underline-offset-4 transition-colors hover:text-gold hover:underline"
+              >
+                7uvshu
+              </a>
+            </span>
             <a
               href="https://www.solarsystemscope.com/textures/"
               target="_blank"
